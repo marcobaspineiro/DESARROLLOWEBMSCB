@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Desarrollo Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-titulo">
+            <img src="imagenes/logoU.png" alt="Logo USFX" width="50" height="50">
+            <div>
+                <h1>Taller de Desarrollo Web</h1>
+                <p>Universidad de San Francisco Xavier - Gestión 2026</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#info">Información</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#registro">Inscripción</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section id="info" class="card">
+            <h2>1. Información general</h2>
+            
+            <figure>
+                <img src="imagenes/BANER.png" alt="Laboratorio Web Banner" width="800" height="200" class="img-responsive">
+                <figcaption>Laboratorio de Tecnología Web - Módulo I y II</figcaption>
+            </figure>
+
+            <h3>Contenido del taller</h3>
+            <ul>
+                <li>Estructura semántica con HTML5</li>
+                <li>Flujo de estilo de cabecera (CSS)</li>
+                <li>Maquetación con Flexbox y CSS Grid</li>
+                <li>Formularios y validación de cliente</li>
+            </ul>
+
+            <h3>Requisitos previos (en orden)</h3>
+            <ol>
+                <li>Nivel básico de la materia Programación I</li>
+                <li>Cuenta con un editor de código instalado</li>
+                <li>Asistencia al Laboratorio y puntualidad</li>
+                <li>Manejo de equipo de cómputo</li>
+            </ol>
+
+            <h3>Glosario técnico</h3>
+            <dl>
+                <dd>Lenguaje de marcado que define la estructura del contenido.</dd>
+                <dd>Estilo en cascada que define la presentación visual.</dd>
+                <dd>Diseño que se adapta al tamaño de cualquier dispositivo.</dd>
+            </dl>
+        </section>
+        <section id="horarios" class="card">
+            <h2>2. Horarios y módulos</h2>
+            <p class="subtitulo-seccion">Cronograma del taller (4 módulos)</p>
+
+            <table>
+                <caption>Cronograma de Clases</caption>
+                <thead>
+                    <tr>
+                        <th>MÓDULO</th>
+                        <th>CONTENIDO</th>
+                        <th>DÍA</th>
+                        <th>HORARIO</th>
+                        <th>HORAS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2"><strong>Módulo I</strong></td>
+                        <td>Etiquetas y estructura HTML5</td>
+                        <td>Lunes</td>
+                        <td>08:00 - 10:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Listas, tablas e imágenes</td>
+                        <td>Miércoles</td>
+                        <td>08:00 - 10:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2"><strong>Módulo II</strong></td>
+                        <td>Selectores y modelo de caja</td>
+                        <td>Lunes</td>
+                        <td>10:00 - 12:00</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Flexbox y CSS Grid</td>
+                        <td>Viernes</td>
+                        <td>10:00 - 12:00</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr class="fila-total">
+                        <td colspan="4"><strong>Total de horas académicas</strong></td>
+                        <td><strong>8</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <p class="enlace-externo">
+                Consulta el calendario oficial en el <a href="https://www.usfx.bo" target="_blank" rel="noopener">sitio de la USFX</a>.
+            </p>
+        </section>
+        <section id="registro" class="card">
+            <h2>3. Formulario de inscripción</h2>
+
+            <form action="" method="GET">
+                <input type="hidden" name="origen" value="portal_web">
+
+                <fieldset>
+                    <legend>Datos personales</legend>
+
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez Rojas" required minlength="3">
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="usuario@usfx.bo" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" required placeholder="••••••••">
+                    </div>
+
+                    <div class="campo">
+                        <label for="fnacimiento">Fecha de nacimiento</label>
+                        <input type="date" id="fnacimiento" name="fnacimiento" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="semestre">Semestre que cursa</label>
+                        <input type="number" id="semestre" name="semestre" min="1" max="10" placeholder="5" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Turno preferido</label>
+                        <div class="opciones-inline">
+                            <label><input type="radio" name="turno" value="mañana" checked> Mañana</label>
+                            <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+                            <label><input type="radio" name="turno" value="noche"> Noche</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Datos académicos</legend>
+
+                    <div class="campo">
+                        <label for="carrera">Carrera</label>
+                        <select id="carrera" name="carrera" required>
+                            <option value="">-- Seleccione --</option>
+                            <option value="sistemas">Ingeniería de Sistemas</option>
+                            <option value="computacion">Ciencias de la Computación</option>
+                            <option value="ti">Tecnologías de la Información</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="certificado">Adjuntar certificado</label>
+                        <input type="file" id="certificado" name="certificado">
+                    </div>
+
+                    <div class="campo">
+                        <label for="comentarios">Comentarios</label>
+                        <textarea id="comentarios" name="comentarios" rows="3" placeholder="Comentarios que esperas del taller..."></textarea>
+                    </div>
+
+                    <div class="campo-check">
+                        <label>
+                            <input type="checkbox" id="terminos" name="terminos" required> Acepto el reglamento del taller
+                        </label>
+                    </div>
+                </fieldset>
+                <div class="acciones-form">
+                    <input type="submit" value="Enviar inscripción" class="btn btn-primary">
+                    <input type="reset" value="Limpiar" class="btn btn-secondary">
+                </div>
+            </form>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <p>SIS 256 — Tecnología y Desarrollo Web | Ing. Carlos David Montellano Barriga</p>
+        <p>Contacto: <a href="mailto:docente@usfx.bo">docente@usfx.bo</a> | <a href="https://www.usfx.bo" target="_blank" rel="noopener">Portal USFX</a></p>
+    </footer>
+
+</body>
+</html>
