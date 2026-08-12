@@ -1,0 +1,120 @@
+/* Layout con CSS Grid */
+.layout {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-template-columns: 180px 1fr 180px;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    gap: 10px;
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+}
+
+/* Áreas de la rejilla */
+.header { 
+    grid-area: header; 
+    background-color: #2c3e50;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.header img {
+    width: 50px;
+    height: auto;
+}
+
+.header div {
+    text-align: center;
+    font-weight: bold;
+}
+
+.nav { 
+    grid-area: nav; 
+    background-color: #e0e0e0;
+    padding: 15px 10px;
+}
+
+.main { 
+    grid-area: main; 
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+.aside { 
+    grid-area: aside;
+    background-color: #f4f4f4;
+    padding: 15px 10px;
+    font-size: 0.9em;
+}
+
+.footer { 
+    grid-area: footer; 
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9em;
+}
+
+/* Menú en la columna NAV */
+ul.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.menu li {
+    margin-bottom: 10px;
+}
+
+ul.menu li a {
+    display: block;
+    padding: 8px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 4px;
+}
+
+ul.menu li a:hover {
+    background-color: #1a5276;
+}
+
+/* Estilos para imágenes y tablas */
+.imagen-pagina {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin: 15px 0;
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
