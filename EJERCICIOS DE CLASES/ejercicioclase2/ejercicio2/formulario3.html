@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurar Pizarra</title>
+    <link rel="stylesheet" href="estilos-pizarra.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Configurar Pizarra</h2>
+        <form action="menu3.php" method="POST">
+            <div class="form-group">
+                <label for="palabra">Palabra:</label>
+                <input type="text" name="palabra" id="palabra" placeholder="Ej: SISTEMAS" required>
+            </div>
+            <div class="form-group">
+                <label for="color">Color Texto:</label>
+                <input type="text" name="color" id="color" placeholder="white o #ffffff" required>
+            </div>
+            <div class="form-group">
+                <label for="color_fondo">Color Fondo:</label>
+                <input type="text" name="color_fondo" id="color_fondo" placeholder="blue o #0000ff" required>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>
