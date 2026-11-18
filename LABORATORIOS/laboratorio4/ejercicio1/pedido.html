@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafetería USFX - Arma tu pedido</title>
+    <link rel="stylesheet" href="../estilos.css">
+    <script src="pedido.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecera">
+        <div>
+            <h1>Cafetería USFX</h1>
+            <p>Arma tu pedido &middot; Ejercicio 1 (JavaScript y DOM)</p>
+        </div>
+        <nav>
+            <span style="font-size: 13px; font-weight: bold; background: var(--dorado); color: #33270a; padding: 6px 12px; border-radius: 14px;">
+                Productos en el pedido <span id="contadorCabecera" class="contador">0</span>
+            </span>
+        </nav>
+    </header>
+
+    <main class="contenedor columnas">
+        <section>
+            <h2>Menú del día</h2>
+            <div class="panel">
+                <div class="barra">
+                    <div class="campo">
+                        <label for="inputBuscar">Buscar producto</label>
+                        <input type="text" id="inputBuscar" placeholder="Escriba parte del nombre...">
+                    </div>
+                    <div class="campo">
+                        <label for="selectCategoria">Categoría</label>
+                        <select id="selectCategoria">
+                            <option value="Todas">Todas</option>
+                            <option value="Salados">Salados</option>
+                            <option value="Platos">Platos</option>
+                            <option value="Postres">Postres</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="resultadoInfo" style="font-size: 13px; color: #6b7a90; margin-top: 5px;"></div>
+            </div>
+
+            
+            <div id="catalogo" class="grilla"></div>
+        </section>
+
+        
+        <aside>
+            <div class="panel">
+                <h2>Tu pedido</h2>
+                <div style="overflow-x: auto;">
+                    <table id="tablaPedido">
+                        <thead>
+                            <tr>
+                                <th>PRODUCTO</th>
+                                <th class="num">CANT.</th>
+                                <th class="num">SUBTOTAL</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="cuerpoTablaPedido">
+                            <tr>
+                                <td colspan="4" class="vacio">Aún no agregó productos.</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">TOTAL</td>
+                                <td class="num" id="totalPedido">Bs 0.00</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <div style="margin-top: 12px; text-align: right;">
+                    <button id="btnVaciar" class="boton boton-sec mini">Vaciar pedido</button>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Datos para la entrega</h2>
+                <div id="contenedorErrores"></div>
+                <form id="formEntrega" novalidate>
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre">
+                        <div class="error-campo" id="errorNombre"></div>
+                    </div>
+                    <div class="campo">
+                        <label for="celular">Celular</label>
+                        <input type="tel" id="celular" name="celular" placeholder="7XXXXXXX">
+                        <div class="error-campo" id="errorCelular"></div>
+                    </div>
+                    <div class="campo">
+                        <label for="entrega">Entrega</label>
+                        <select id="entrega" name="entrega">
+                            <option value="Recoger en caja">Recoger en caja</option>
+                            <option value="Llevar al aula">Llevar al aula</option>
+                        </select>
+                    </div>
+                    <div class="campo oculto" id="campoAula">
+                        <label for="aula">Aula (ej. A-12)</label>
+                        <input type="text" id="aula" name="aula" placeholder="A-12">
+                        <div class="error-campo" id="errorAula"></div>
+                    </div>
+                    <button type="submit" class="boton boton-ok" style="width: 100%; margin-top: 10px;">Confirmar pedido</button>
+                </form>
+            </div>
+            <div id="mensajeConfirmacion"></div>
+        </aside>
+    </main>
+
+    <footer class="pie">
+        SIS-256 &middot; Tecnología y Desarrollo Web &middot; Laboratorio 4[cite: 17]
+    </footer>
+
+</body>
+</html>

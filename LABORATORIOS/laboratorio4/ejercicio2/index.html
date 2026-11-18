@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafetería USFX - Administración del Menú</title>
+    <link rel="stylesheet" href="../estilos.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecera">
+        <div>
+            <h1>Cafetería USFX</h1>
+            <p>Administración del menú &middot; Ejercicio 2 (AJAX con Fetch API)</p>
+        </div>
+        <nav>
+            <button data-vista="inicio" class="activo">Inicio</button>
+            <button data-vista="menu">Menú</button>
+            <button data-vista="nuevo">Nuevo producto</button>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <div id="contenido">
+        </div>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-caja">
+            <div class="modal-titulo" id="modalTitulo">Detalle</div>
+            <div class="modal-cuerpo" id="modalCuerpo"></div>
+            <div class="modal-pie" id="modalPie">
+                <button id="modalCerrar" class="boton boton-sec mini">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pie">
+        SIS-256 &middot; Tecnología y Desarrollo Web &middot; Laboratorio 4[cite: 22]
+    </footer>
+
+</body>
+</html>
